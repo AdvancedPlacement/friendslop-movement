@@ -65,10 +65,7 @@ func on_create_tube():
 	add_world()
 
 func update_session(new_text: String):
-	button_join_tube.disabled = new_text ==  ""
-	var caret_pos: int = line_edit_session.caret_column
-	line_edit_session.text = new_text.to_upper()
-	line_edit_session.caret_column = caret_pos
+	button_join_tube.disabled = new_text == ""
 func update_username(new_text: String):
 	Global.username = new_text
 func on_error_raised(_code, _message):

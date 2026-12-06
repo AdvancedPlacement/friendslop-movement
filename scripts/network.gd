@@ -61,6 +61,7 @@ func add_player(peer_id: int):
 func remove_player(peer_id: int):
 	if peer_id == 1:
 		leave_server() #server host left, close
+		return
 		
 	var players: Array[Node] = get_tree().get_nodes_in_group('Players')
 	var player_to_remoove = players.find_custom(func(item): return item.name == str(peer_id))

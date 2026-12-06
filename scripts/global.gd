@@ -1,7 +1,7 @@
 extends Node
 #track where we want projectiles / objects to go in here.
 const BALL = preload("res://scenes/environment/ball.tscn")
-
+var username := ''
 var forest: Node3D
 var spawn_container: Node3D 
 

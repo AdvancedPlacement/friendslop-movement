@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://duf5f2j4g42og"]
+
+[ext_resource type="PackedScene" uid="uid://ygujha68p04i" path="res://scenes/ui/main_menu.tscn" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=2082555563]
+
+[node name="MainMenu" parent="." unique_id=1180806274 instance=ExtResource("1_o5qli")]
